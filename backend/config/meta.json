@@ -1,0 +1,11 @@
+{
+  "training_window": 90,
+  "ema_smoothing_tau": 10,
+  "max_iterations_initial": 50,
+  "max_iterations_adaptive": 15,
+  "retrain_frequency_days": 3,
+  "convergence_sensitivity": 0.005,
+  "popsize": 10,
+  "walk_forward_test_days": 30,
+  "walk_forward_train_days": 90
+}

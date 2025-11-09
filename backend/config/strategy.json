@@ -1,0 +1,14 @@
+{
+  "atr_stop_mult": 2.5,
+  "risk_per_trade": 0.005,
+  "dyn_stop_base": 1.5,
+  "rsi_exit_period": 7,
+  "vol_spike_threshold": 2.0,
+  "vol_contract_pctile": 0.30,
+  "vol_variance_limit": 0.25,
+  "correlation_cap": 0.7,
+  "time_expiry_days": 10,
+  "fear_greed_mult": 1.5,
+  "fee": 0.001,
+  "slippage": 0.0005
+}
